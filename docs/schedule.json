@@ -1,6 +1,6 @@
 {
   "term": "2261",
-  "scraped_at": "2026-12-15T07:17:21.204427",
+  "scraped_at": "2026-12-21T20:26:43.453655",
   "rooms": {
     "NSC-O208": {
       "building": "NSC",
@@ -138,6 +138,16 @@
             "T",
             "R"
           ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "PCB 3023",
+          "title": "Molecular Cell Biology"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
           "start": "13:30",
           "end": "14:45",
           "course": "PCB 3044",
@@ -248,12 +258,12 @@
         },
         {
           "days": [
-            "R"
+            "F"
           ],
-          "start": "08:30",
-          "end": "09:20",
-          "course": "COP 3502C",
-          "title": "Computer Science I"
+          "start": "07:30",
+          "end": "09:15",
+          "course": "MAC 2311C",
+          "title": "Calculus with Analytic Geometry I"
         },
         {
           "days": [
@@ -273,29 +283,11 @@
       "slots": [
         {
           "days": [
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "AMH 2020",
-          "title": "U.S. History: 1877-Present"
-        },
-        {
-          "days": [
             "M",
             "W"
           ],
           "start": "10:30",
           "end": "11:45",
-          "course": "AMH 2020",
-          "title": "U.S. History: 1877-Present"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "09:00",
-          "end": "10:15",
           "course": "AMH 2020",
           "title": "U.S. History: 1877-Present"
         },
@@ -326,21 +318,6 @@
           "end": "15:15",
           "course": "MAC 2311C",
           "title": "Calculus with Analytic Geometry I"
-        }
-      ]
-    },
-    "UWCV-0302": {
-      "building": "UWCV",
-      "room": "0302",
-      "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "14:30",
-          "end": "15:45",
-          "course": "AMH 2020",
-          "title": "U.S. History: 1877-Present"
         }
       ]
     },
@@ -463,15 +440,6 @@
           "end": "20:50",
           "course": "GEB 4104",
           "title": "Small Business Development"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "15:30",
-          "end": "16:20",
-          "course": "COP 3502C",
-          "title": "Computer Science I"
         }
       ]
     },
@@ -528,6 +496,16 @@
           "end": "17:45",
           "course": "BSC 3453C",
           "title": "Biological Research Methods and Experimental Design"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "MAP 2302H",
+          "title": "Honors Differential Equations"
         }
       ]
     },
@@ -586,6 +564,24 @@
           "days": [
             "W"
           ],
+          "start": "14:30",
+          "end": "15:20",
+          "course": "PHY 2048",
+          "title": "General Physics Using Calculus I"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "15:30",
+          "end": "16:20",
+          "course": "PHY 2048",
+          "title": "General Physics Using Calculus I"
+        },
+        {
+          "days": [
+            "W"
+          ],
           "start": "17:30",
           "end": "18:20",
           "course": "PHY 2048",
@@ -631,17 +627,17 @@
           "days": [
             "W"
           ],
-          "start": "07:30",
-          "end": "08:20",
-          "course": "PHY 2048",
-          "title": "General Physics Using Calculus I"
+          "start": "08:30",
+          "end": "09:20",
+          "course": "PHY 2048C",
+          "title": "Honors General Physics Using Calculus I"
         },
         {
           "days": [
-            "W"
+            "M"
           ],
-          "start": "08:30",
-          "end": "09:20",
+          "start": "14:30",
+          "end": "15:20",
           "course": "PHY 2048C",
           "title": "Honors General Physics Using Calculus I"
         },
@@ -710,10 +706,10 @@
         },
         {
           "days": [
-            "T"
+            "F"
           ],
-          "start": "13:30",
-          "end": "14:20",
+          "start": "14:30",
+          "end": "15:20",
           "course": "PHY 2049",
           "title": "General Physics Using Calculus II"
         },
@@ -721,8 +717,8 @@
           "days": [
             "F"
           ],
-          "start": "14:30",
-          "end": "15:20",
+          "start": "15:30",
+          "end": "16:20",
           "course": "PHY 2049",
           "title": "General Physics Using Calculus II"
         }
@@ -747,10 +743,10 @@
             "T",
             "R"
           ],
-          "start": "10:30",
-          "end": "11:50",
-          "course": "QMB 3311",
-          "title": "Python for Business Analytics"
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 4651",
+          "title": "Auditing"
         },
         {
           "days": [
@@ -848,12 +844,12 @@
         },
         {
           "days": [
-            "W"
+            "T"
           ],
-          "start": "12:00",
-          "end": "14:50",
-          "course": "ENT 4013",
-          "title": "New Venture Design"
+          "start": "10:30",
+          "end": "13:20",
+          "course": "SOW 3620",
+          "title": "Culturally Competent Social Work Practice"
         },
         {
           "days": [
@@ -1447,13 +1443,12 @@
         },
         {
           "days": [
-            "T",
             "R"
           ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "FIN 4504",
-          "title": "Equity and Capital Markets"
+          "start": "18:00",
+          "end": "20:50",
+          "course": "MAN 6721",
+          "title": "Applied Strategy and Business Policy"
         },
         {
           "days": [
@@ -1463,6 +1458,16 @@
           "end": "14:45",
           "course": "ANT 4802",
           "title": "Ethnographic Research and Field Methods"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "SPB 4804",
+          "title": "Sports Marketing"
         }
       ]
     },
@@ -1500,6 +1505,15 @@
         },
         {
           "days": [
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "course": "EEL 3801C",
+          "title": "Computer Organization"
+        },
+        {
+          "days": [
             "T",
             "R"
           ],
@@ -1507,16 +1521,6 @@
           "end": "10:15",
           "course": "EEL 4914",
           "title": "Senior Design I"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "EIN 4517",
-          "title": "Systems Engineering"
         },
         {
           "days": [
@@ -1841,6 +1845,16 @@
         },
         {
           "days": [
+            "T",
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "PHY 2048",
+          "title": "General Physics Using Calculus I"
+        },
+        {
+          "days": [
             "M",
             "W",
             "F"
@@ -1941,15 +1955,6 @@
           "end": "14:50",
           "course": "MAN 4143",
           "title": "Leadership Development"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "REE 4203",
-          "title": "Commercial Real Estate Finance"
         },
         {
           "days": [
@@ -2114,6 +2119,24 @@
         },
         {
           "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "ACG 4651",
+          "title": "Auditing"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "MAN 6721",
+          "title": "Applied Strategy and Business Policy"
+        },
+        {
+          "days": [
             "M",
             "W"
           ],
@@ -2131,6 +2154,16 @@
           "end": "14:45",
           "course": "CPO 4731",
           "title": "Politics of Democratization"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "15:00",
+          "end": "16:20",
+          "course": "HSC 3102",
+          "title": "Foundations of Health Behavior"
         },
         {
           "days": [
@@ -2313,16 +2346,6 @@
           "end": "10:20",
           "course": "INR 4102",
           "title": "American Foreign Policy"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "POT 4305",
-          "title": "Democracy, Capitalism, and the Individual"
         }
       ]
     },
@@ -2381,15 +2404,6 @@
           "end": "20:50",
           "course": "MHS 6420",
           "title": "Foundations of Multicultural Counseling"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "PHY 2053",
-          "title": "College Physics I"
         },
         {
           "days": [
@@ -2654,15 +2668,6 @@
         },
         {
           "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "ACG 4651",
-          "title": "Auditing"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
@@ -2719,6 +2724,25 @@
           "end": "16:15",
           "course": "PHP 4782",
           "title": "Phenomenology"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "13:00",
+          "end": "14:50",
+          "course": "ART 4859C",
+          "title": "Art BA Capstone"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 3211",
+          "title": "Preventive Health Care"
         },
         {
           "days": [
@@ -2886,16 +2910,6 @@
         },
         {
           "days": [
-            "T",
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "EMA 4503",
-          "title": "Materials Characterization Techniques"
-        },
-        {
-          "days": [
             "M",
             "W"
           ],
@@ -2932,6 +2946,16 @@
           "end": "14:45",
           "course": "COP 6731",
           "title": "Advanced Database Systems"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "MAP 4103",
+          "title": "Mathematical Modeling I"
         }
       ]
     },
@@ -3006,15 +3030,6 @@
         },
         {
           "days": [
-            "M"
-          ],
-          "start": "14:30",
-          "end": "16:20",
-          "course": "EGN 3331C",
-          "title": "Mechanics of Materials"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
@@ -3085,6 +3100,17 @@
           "end": "11:20",
           "course": "AST 4932",
           "title": "Special Topics"
+        },
+        {
+          "days": [
+            "M",
+            "W",
+            "F"
+          ],
+          "start": "09:30",
+          "end": "10:20",
+          "course": "PHY 2048C",
+          "title": "Honors General Physics Using Calculus I"
         },
         {
           "days": [
@@ -3221,6 +3247,16 @@
           "end": "16:15",
           "course": "EML 5066",
           "title": "Computational Methods in Mechanical and Aerospace Engineering"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "EML 6211",
+          "title": "Continuum Mechanics"
         },
         {
           "days": [
@@ -3714,6 +3750,16 @@
         },
         {
           "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "CHM 2211",
+          "title": "Organic Chemistry II"
+        },
+        {
+          "days": [
             "W"
           ],
           "start": "09:00",
@@ -3802,6 +3848,60 @@
           "end": "16:20",
           "course": "SPA 4104",
           "title": "Neurological Bases of Speech, Language, and Hearing"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
         },
         {
           "days": [
@@ -3932,6 +4032,15 @@
           "end": "10:15",
           "course": "COT 6410",
           "title": "Computational Complexity"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "PAD 4334",
+          "title": "Urban Design"
         },
         {
           "days": [
@@ -4123,6 +4232,15 @@
         },
         {
           "days": [
+            "F"
+          ],
+          "start": "08:30",
+          "end": "09:20",
+          "course": "PHY 2048",
+          "title": "General Physics Using Calculus I"
+        },
+        {
+          "days": [
             "R"
           ],
           "start": "12:30",
@@ -4190,15 +4308,6 @@
           "days": [
             "F"
           ],
-          "start": "16:30",
-          "end": "17:20",
-          "course": "COP 3502C",
-          "title": "Computer Science I"
-        },
-        {
-          "days": [
-            "F"
-          ],
           "start": "17:30",
           "end": "18:20",
           "course": "COP 3502C",
@@ -4219,6 +4328,15 @@
           ],
           "start": "19:30",
           "end": "20:20",
+          "course": "COP 3502C",
+          "title": "Computer Science I"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "13:30",
+          "end": "14:20",
           "course": "COP 3502C",
           "title": "Computer Science I"
         },
@@ -4316,6 +4434,16 @@
         },
         {
           "days": [
+            "M",
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "SPN 1121C",
+          "title": "Elementary Spanish Language and Civilization II"
+        },
+        {
+          "days": [
             "T",
             "R"
           ],
@@ -4369,16 +4497,6 @@
           "end": "13:15",
           "course": "MAA 6508",
           "title": "Hilbert Spaces with Applications"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "MAA 4402",
-          "title": "Introduction to Complex Variables"
         }
       ]
     },
@@ -4421,30 +4539,10 @@
             "M",
             "W"
           ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "COP 3223C",
-          "title": "Introduction to Programming with C"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
           "start": "09:00",
           "end": "10:15",
           "course": "COP 3502C",
           "title": "Computer Science I"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "COP 3503C",
-          "title": "Computer Science II"
         },
         {
           "days": [
@@ -4503,12 +4601,31 @@
         },
         {
           "days": [
+            "M",
+            "W"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
             "R"
           ],
           "start": "12:00",
           "end": "13:15",
           "course": "ANT 2511",
           "title": "Biological Anthropology"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "09:00",
+          "end": "11:50",
+          "course": "CGN 3405",
+          "title": "Applied Numerical Methods for Civil Engineering"
         },
         {
           "days": [
@@ -4837,16 +4954,6 @@
         },
         {
           "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "EML 6211",
-          "title": "Continuum Mechanics"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
@@ -4893,16 +5000,6 @@
           "end": "14:45",
           "course": "CAP 6419",
           "title": "3D Computer Vision"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "COP 5621",
-          "title": "Compiler Construction"
         },
         {
           "days": [
@@ -5103,6 +5200,15 @@
         },
         {
           "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "ACG 4651",
+          "title": "Auditing"
+        },
+        {
+          "days": [
             "M",
             "W"
           ],
@@ -5110,15 +5216,6 @@
           "end": "11:45",
           "course": "CCJ 4701",
           "title": "Research Methods in Criminal Justice"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "FIN 4243",
-          "title": "Debt and Money Markets"
         },
         {
           "days": [
@@ -5151,6 +5248,16 @@
         },
         {
           "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "PCB 4234",
+          "title": "Cancer Biology"
+        },
+        {
+          "days": [
             "W",
             "F"
           ],
@@ -5177,13 +5284,22 @@
         },
         {
           "days": [
-            "M",
-            "W"
+            "T"
           ],
           "start": "15:00",
           "end": "16:15",
-          "course": "PHI 3323",
-          "title": "Minds and Machines: Philosophy of Cognitive Science"
+          "course": "ENC 1102",
+          "title": "Composition II"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "ENC 1102",
+          "title": "Composition II"
         },
         {
           "days": [
@@ -5263,6 +5379,15 @@
           "end": "20:50",
           "course": "EEL 6425C",
           "title": "RF and Microwave Measurement Techniques"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "11:50",
+          "course": "EEL 3552C",
+          "title": "Signal Analysis and Analog Communication"
         },
         {
           "days": [
@@ -5528,6 +5653,16 @@
         },
         {
           "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "PHI 2101",
+          "title": "Formal Logic I"
+        },
+        {
+          "days": [
             "T"
           ],
           "start": "10:30",
@@ -5537,22 +5672,22 @@
         },
         {
           "days": [
-            "M",
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "SPC 1608",
-          "title": "Fundamentals of Oral Communication"
-        },
-        {
-          "days": [
             "R"
           ],
           "start": "09:00",
           "end": "10:15",
           "course": "ENC 1102",
           "title": "Composition II"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "SPN 1121C",
+          "title": "Elementary Spanish Language and Civilization II"
         },
         {
           "days": [
@@ -5617,12 +5752,12 @@
         },
         {
           "days": [
-            "M"
+            "T"
           ],
           "start": "18:00",
           "end": "20:50",
-          "course": "EDA 7426",
-          "title": "Doctoral Academic Research and Writing for Education"
+          "course": "CRW 6920",
+          "title": "Fiction Workshop"
         }
       ]
     },
@@ -5791,33 +5926,29 @@
         }
       ]
     },
-    "WV11-0117": {
-      "building": "WV11",
-      "room": "0117",
+    "HEC-0110": {
+      "building": "HEC",
+      "room": "0110",
       "slots": [
         {
           "days": [
+            "T",
             "R"
           ],
-          "start": "09:00",
-          "end": "11:50",
-          "course": "EEL 3123C",
-          "title": "Linear Circuits II"
-        }
-      ]
-    },
-    "WV11-0244": {
-      "building": "WV11",
-      "room": "0244",
-      "slots": [
+          "start": "16:30",
+          "end": "17:45",
+          "course": "EEL 3552C",
+          "title": "Signal Analysis and Analog Communication"
+        },
         {
           "days": [
+            "T",
             "R"
           ],
-          "start": "13:00",
-          "end": "15:50",
-          "course": "EEL 3123C",
-          "title": "Linear Circuits II"
+          "start": "18:30",
+          "end": "20:15",
+          "course": "MAS 3105H",
+          "title": "Honors Matrix and Linear Algebra"
         }
       ]
     },
@@ -5853,16 +5984,6 @@
           "end": "17:45",
           "course": "EML 4703",
           "title": "Fluid Mechanics II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "07:30",
-          "end": "08:45",
-          "course": "PHY 2053",
-          "title": "College Physics I"
         },
         {
           "days": [
@@ -6027,6 +6148,15 @@
           "days": [
             "F"
           ],
+          "start": "14:30",
+          "end": "15:20",
+          "course": "COP 3503C",
+          "title": "Computer Science II"
+        },
+        {
+          "days": [
+            "F"
+          ],
           "start": "15:30",
           "end": "16:20",
           "course": "COP 3503C",
@@ -6058,12 +6188,39 @@
       "slots": [
         {
           "days": [
+            "R"
+          ],
+          "start": "15:00",
+          "end": "17:50",
+          "course": "EEL 3801C",
+          "title": "Computer Organization"
+        },
+        {
+          "days": [
             "M"
           ],
           "start": "15:00",
           "end": "17:50",
           "course": "EEL 3801C",
           "title": "Computer Organization"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "17:50",
+          "course": "EEL 3801C",
+          "title": "Computer Organization"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "15:00",
+          "end": "17:50",
+          "course": "EEL 4612C",
+          "title": "Introduction to Modern and Robust Control"
         },
         {
           "days": [
@@ -6085,7 +6242,7 @@
         },
         {
           "days": [
-            "F"
+            "W"
           ],
           "start": "18:00",
           "end": "20:50",
@@ -6097,7 +6254,7 @@
             "R"
           ],
           "start": "18:00",
-          "end": "21:50",
+          "end": "20:50",
           "course": "EEE 3342C",
           "title": "Digital Systems"
         },
@@ -6112,45 +6269,429 @@
         }
       ]
     },
-    "ENG1-O274": {
-      "building": "ENG1",
-      "room": "O274",
+    "CB1-O103": {
+      "building": "CB1",
+      "room": "O103",
       "slots": [
         {
           "days": [
-            "F"
+            "M",
+            "W"
           ],
-          "start": "12:00",
-          "end": "14:50",
-          "course": "EEL 3926L",
-          "title": "ECE Design Lab"
+          "start": "16:30",
+          "end": "17:45",
+          "course": "EEL 4216",
+          "title": "Fundamentals of Electric Power Systems"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "MAR 3503",
+          "title": "Consumer Behavior"
         },
         {
           "days": [
             "T"
           ],
-          "start": "15:00",
-          "end": "17:50",
-          "course": "EEE 4309C",
-          "title": "Electronics II"
+          "start": "18:00",
+          "end": "20:50",
+          "course": "ACG 6636",
+          "title": "Advanced Auditing"
         },
         {
           "days": [
-            "M"
+            "R"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "SPA 4032",
+          "title": "Audiology"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "SPA 4326",
+          "title": "Hearing Disorders Across the Lifespan"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "T"
           ],
           "start": "12:00",
-          "end": "14:50",
-          "course": "EEE 4309C",
-          "title": "Electronics II"
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4555",
+          "title": "Pathophysiology I"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
         },
         {
           "days": [
             "M"
           ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:20",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
           "start": "15:00",
-          "end": "17:50",
-          "course": "EEE 4309C",
-          "title": "Electronics II"
+          "end": "16:15",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
         }
       ]
     },
@@ -6220,15 +6761,6 @@
           ],
           "start": "10:30",
           "end": "11:45",
-          "course": "EEL 4612C",
-          "title": "Introduction to Modern and Robust Control"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "15:00",
-          "end": "17:50",
           "course": "EEL 4612C",
           "title": "Introduction to Modern and Robust Control"
         },
@@ -6448,16 +6980,6 @@
         },
         {
           "days": [
-            "T",
-            "R"
-          ],
-          "start": "19:30",
-          "end": "20:45",
-          "course": "EGN 3211",
-          "title": "Engineering Analysis and Computation"
-        },
-        {
-          "days": [
             "M",
             "W"
           ],
@@ -6526,151 +7048,6 @@
         }
       ]
     },
-    "ENG2-0203": {
-      "building": "ENG2",
-      "room": "0203",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "EEL 4781",
-          "title": "Computer Communication Networks"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "CHS 6613",
-          "title": "Current Topics in Environmental Chemistry"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "CHS 4615",
-          "title": "Environmental Chemistry"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "MCB 3203",
-          "title": "Pathogenic Microbiology"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "STA 4321",
-          "title": "Statistical Theory I"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "STA 4724",
-          "title": "Big Data Analytics Methods"
-        }
-      ]
-    },
-    "NSC-O110": {
-      "building": "NSC",
-      "room": "O110",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "EEL 4783",
-          "title": "Hardware Description Languages in Digital Systems Design"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "SYP 4550",
-          "title": "Drug Use in Society"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "COM 4563",
-          "title": "Principles of Social Innovation and Activism"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "SYG 2010",
-          "title": "Social Problems"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "MLS 4505",
-          "title": "Immunodiagnostics"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "12:00",
-          "end": "14:50",
-          "course": "CAP 5151",
-          "title": "Internet of Things Security and Privacy"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "CAP 6614",
-          "title": "Current Topics in Machine Learning"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "PUR 3204C",
-          "title": "Ad/PR Professional Foundations"
-        }
-      ]
-    },
     "BA2-0208": {
       "building": "BA2",
       "room": "0208",
@@ -6722,16 +7099,6 @@
           "end": "14:45",
           "course": "FIN 4504",
           "title": "Equity and Capital Markets"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "FIN 4514",
-          "title": "Portfolio Analysis and Management"
         },
         {
           "days": [
@@ -6829,6 +7196,16 @@
         },
         {
           "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "SPN 1121C",
+          "title": "Elementary Spanish Language and Civilization II"
+        },
+        {
+          "days": [
             "F"
           ],
           "start": "09:00",
@@ -6870,16 +7247,6 @@
           "end": "17:45",
           "course": "EUH 2001",
           "title": "Western Civilization II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "FIN 4504",
-          "title": "Equity and Capital Markets"
         },
         {
           "days": [
@@ -7044,6 +7411,16 @@
         },
         {
           "days": [
+            "M",
+            "W"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "MAC 2311C",
+          "title": "Calculus with Analytic Geometry I"
+        },
+        {
+          "days": [
             "T",
             "R"
           ],
@@ -7140,26 +7517,6 @@
             "T",
             "R"
           ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "BSC 2010C",
-          "title": "Biology I"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "BSC 2011C",
-          "title": "Biology II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
           "start": "16:30",
           "end": "17:45",
           "course": "COP 4932",
@@ -7174,6 +7531,16 @@
           "end": "11:45",
           "course": "MAC 1140C",
           "title": "Pre-Calculus Algebra"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "18:00",
+          "end": "19:45",
+          "course": "MAC 2313",
+          "title": "Calculus with Analytic Geometry III"
         }
       ]
     },
@@ -7185,8 +7552,8 @@
           "days": [
             "W"
           ],
-          "start": "19:30",
-          "end": "20:45",
+          "start": "10:30",
+          "end": "11:45",
           "course": "EML 3034C",
           "title": "Modeling Methods in Mechanical and Aerospace Engineering"
         },
@@ -7196,6 +7563,15 @@
           ],
           "start": "07:30",
           "end": "08:45",
+          "course": "EML 3034C",
+          "title": "Modeling Methods in Mechanical and Aerospace Engineering"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
           "course": "EML 3034C",
           "title": "Modeling Methods in Mechanical and Aerospace Engineering"
         },
@@ -7386,16 +7762,6 @@
             "T",
             "R"
           ],
-          "start": "18:00",
-          "end": "19:15",
-          "course": "COP 3223C",
-          "title": "Introduction to Programming with C"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
           "start": "10:30",
           "end": "11:45",
           "course": "COP 4934",
@@ -7460,6 +7826,24 @@
       "slots": [
         {
           "days": [
+            "M"
+          ],
+          "start": "15:30",
+          "end": "17:20",
+          "course": "EML 3303C",
+          "title": "Mechanical Engineering Measurements"
+        },
+        {
+          "days": [
+            "S"
+          ],
+          "start": "10:30",
+          "end": "12:20",
+          "course": "EML 3303C",
+          "title": "Mechanical Engineering Measurements"
+        },
+        {
+          "days": [
             "S"
           ],
           "start": "16:30",
@@ -7482,6 +7866,15 @@
           ],
           "start": "12:30",
           "end": "14:20",
+          "course": "EAS 3800C",
+          "title": "Aerospace Engineering Measurements"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "19:30",
+          "end": "21:20",
           "course": "EAS 3800C",
           "title": "Aerospace Engineering Measurements"
         },
@@ -7528,25 +7921,6 @@
           "end": "10:15",
           "course": "SPC 1603H",
           "title": "Honors Fundamentals of Technical Presentation"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "ENC 1102",
-          "title": "Composition II"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "ENC 1102",
-          "title": "Composition II"
         },
         {
           "days": [
@@ -7702,23 +8076,13 @@
         },
         {
           "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "MAC 2311C",
-          "title": "Calculus with Analytic Geometry I"
-        },
-        {
-          "days": [
-            "M",
-            "W"
+            "T",
+            "R"
           ],
           "start": "18:00",
           "end": "19:45",
-          "course": "MAC 2312",
-          "title": "Calculus with Analytic Geometry II"
+          "course": "MAC 2313",
+          "title": "Calculus with Analytic Geometry III"
         }
       ]
     },
@@ -7755,16 +8119,6 @@
         },
         {
           "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "FIN 4243",
-          "title": "Debt and Money Markets"
-        },
-        {
-          "days": [
             "F"
           ],
           "start": "10:30",
@@ -7780,6 +8134,16 @@
           "end": "20:50",
           "course": "SPA 4326",
           "title": "Hearing Disorders Across the Lifespan"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "15:00",
+          "end": "16:20",
+          "course": "HSC 4501",
+          "title": "Epidemiology of Chronic Diseases"
         },
         {
           "days": [
@@ -7862,16 +8226,6 @@
           "end": "10:15",
           "course": "EGN 3343",
           "title": "Thermodynamics"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "BSC 2010C",
-          "title": "Biology I"
         },
         {
           "days": [
@@ -7975,6 +8329,16 @@
           "end": "20:50",
           "course": "TAX 6065",
           "title": "Tax Research"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "ANT 2511",
+          "title": "Biological Anthropology"
         }
       ]
     },
@@ -8522,15 +8886,6 @@
         },
         {
           "days": [
-            "R"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "COM 4110",
-          "title": "Business and Professional Communication"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
@@ -8629,30 +8984,12 @@
         },
         {
           "days": [
-            "T"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "PAD 3390",
-          "title": "Hazard Mitigation and Preparedness"
-        },
-        {
-          "days": [
             "M"
           ],
           "start": "18:00",
           "end": "20:50",
           "course": "COM 6401",
           "title": "Communication Theory"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "PLA 3277",
-          "title": "The Law of Torts"
         },
         {
           "days": [
@@ -8834,12 +9171,21 @@
         },
         {
           "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "COM 3311",
+          "title": "Communication Research Methods"
+        },
+        {
+          "days": [
             "R"
           ],
           "start": "15:00",
           "end": "16:15",
-          "course": "PAD 4414",
-          "title": "Human Resource Administration"
+          "course": "COM 4081",
+          "title": "Human-Machine Communication"
         },
         {
           "days": [
@@ -9029,6 +9375,15 @@
         },
         {
           "days": [
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "COM 3311",
+          "title": "Communication Research Methods"
+        },
+        {
+          "days": [
             "T"
           ],
           "start": "10:30",
@@ -9050,6 +9405,24 @@
           "end": "13:45",
           "course": "HSA 3104",
           "title": "Health Services Administration Cornerstone"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "PAD 3390",
+          "title": "Hazard Mitigation and Preparedness"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "PAD 4414",
+          "title": "Human Resource Administration"
         },
         {
           "days": [
@@ -9136,15 +9509,6 @@
         },
         {
           "days": [
-            "R"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "PHY 2049",
-          "title": "General Physics Using Calculus II"
-        },
-        {
-          "days": [
             "T"
           ],
           "start": "13:30",
@@ -9194,6 +9558,15 @@
           ],
           "start": "12:30",
           "end": "13:20",
+          "course": "COP 3502C",
+          "title": "Computer Science I"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:20",
           "course": "COP 3502C",
           "title": "Computer Science I"
         },
@@ -9287,31 +9660,12 @@
         },
         {
           "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4201",
-          "title": "Community Health"
-        },
-        {
-          "days": [
             "T"
           ],
           "start": "17:00",
           "end": "18:50",
           "course": "CGN 4808C",
           "title": "CECE Capstone Design"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "08:00",
-          "end": "09:45",
-          "course": "MAC 2312",
-          "title": "Calculus with Analytic Geometry II"
         },
         {
           "days": [
@@ -9411,16 +9765,6 @@
           "end": "13:15",
           "course": "ITA 1121C",
           "title": "Elementary Italian Language and Civilization II"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "ENC 1102",
-          "title": "Composition II"
         },
         {
           "days": [
@@ -9627,15 +9971,6 @@
         },
         {
           "days": [
-            "T"
-          ],
-          "start": "10:00",
-          "end": "11:50",
-          "course": "PSY 3213C",
-          "title": "Research Methods in Psychology"
-        },
-        {
-          "days": [
             "M"
           ],
           "start": "12:00",
@@ -9710,6 +10045,15 @@
           "end": "20:50",
           "course": "RMI 4135",
           "title": "Employee Benefit Plans"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "ENC 1102",
+          "title": "Composition II"
         },
         {
           "days": [
@@ -9793,6 +10137,96 @@
           "end": "10:15",
           "course": "MCB 3020C",
           "title": "Honors General Microbiology"
+        }
+      ]
+    },
+    "TCH-0107": {
+      "building": "TCH",
+      "room": "0107",
+      "slots": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "MAD 4301",
+          "title": "Introduction to Graph Theory"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "EDA 7426",
+          "title": "Doctoral Academic Research and Writing for Education"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "ENC 1102",
+          "title": "Composition II"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "ENC 3331",
+          "title": "Rhetoric and Civic Engagement"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "ANT 4165",
+          "title": "Archaeology of Pre-Columbian South America"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "BSC 5665",
+          "title": "Clinical Embryology and Congenital Malformations"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "19:50",
+          "course": "ENG 6810",
+          "title": "Theories of Texts and Technology"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "PCB 4805",
+          "title": "Endocrinology"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "ZOO 4605",
+          "title": "Human Clinical Embryology and Congenital Malformation"
         }
       ]
     },
@@ -9889,17 +10323,6 @@
         {
           "days": [
             "M",
-            "W",
-            "F"
-          ],
-          "start": "15:30",
-          "end": "16:20",
-          "course": "PSY 3204C",
-          "title": "Statistical Methods in Psychology"
-        },
-        {
-          "days": [
-            "M",
             "W"
           ],
           "start": "08:00",
@@ -9964,41 +10387,11 @@
       "slots": [
         {
           "days": [
-            "M",
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "MAR 3391",
-          "title": "Professional Selling"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "MAR 3391",
-          "title": "Professional Selling"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
           "start": "15:00",
           "end": "16:15",
-          "course": "MAR 3391",
-          "title": "Professional Selling"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
           "course": "MAR 3391",
           "title": "Professional Selling"
         },
@@ -10010,16 +10403,6 @@
           "end": "20:50",
           "course": "MAR 3391",
           "title": "Professional Selling"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "FIN 4243",
-          "title": "Debt and Money Markets"
         }
       ]
     },
@@ -10100,426 +10483,20 @@
             "T",
             "R"
           ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4930",
+          "title": "Health Sciences Seminar"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
           "start": "09:00",
           "end": "10:15",
           "course": "INR 4755",
           "title": "Psychological Operations and Influence Warfare"
-        }
-      ]
-    },
-    "CB1-O103": {
-      "building": "CB1",
-      "room": "O103",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "MAR 3503",
-          "title": "Consumer Behavior"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "ACG 6636",
-          "title": "Advanced Auditing"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "SPA 4032",
-          "title": "Audiology"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "SPA 4326",
-          "title": "Hearing Disorders Across the Lifespan"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "HSC 4555",
-          "title": "Pathophysiology I"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "09:00",
-          "end": "10:20",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "HSC 4558",
-          "title": "Pathophysiology II"
         }
       ]
     },
@@ -10555,16 +10532,6 @@
           "end": "17:45",
           "course": "CES 4702",
           "title": "Reinforced Concrete Structures"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "EMA 3102",
-          "title": "Thermodynamics of Materials"
         },
         {
           "days": [
@@ -10662,15 +10629,6 @@
           "days": [
             "F"
           ],
-          "start": "11:30",
-          "end": "13:15",
-          "course": "MAC 2311C",
-          "title": "Calculus with Analytic Geometry I"
-        },
-        {
-          "days": [
-            "F"
-          ],
           "start": "13:30",
           "end": "15:15",
           "course": "MAC 2311C",
@@ -10710,16 +10668,6 @@
           "end": "20:50",
           "course": "MAR 3721",
           "title": "Digital Media Marketing"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "MAR 4804",
-          "title": "Marketing Strategy"
         },
         {
           "days": [
@@ -10885,6 +10833,25 @@
         },
         {
           "days": [
+            "F"
+          ],
+          "start": "10:30",
+          "end": "12:20",
+          "course": "EGN 3331C",
+          "title": "Mechanics of Materials"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HIS 3600",
+          "title": "Professionalizing History Majors"
+        },
+        {
+          "days": [
             "M",
             "W"
           ],
@@ -10892,15 +10859,6 @@
           "end": "17:45",
           "course": "CAP 6938",
           "title": "Special Topics"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "08:30",
-          "end": "10:20",
-          "course": "CGN 3700C",
-          "title": "Civil Engineering Measurements"
         },
         {
           "days": [
@@ -10919,16 +10877,6 @@
           "start": "13:30",
           "end": "14:45",
           "course": "PCB 5447",
-          "title": "Disease Ecology & Ecoimmunology"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "PCB 4402",
           "title": "Disease Ecology & Ecoimmunology"
         }
       ]
@@ -10996,16 +10944,6 @@
           "end": "13:15",
           "course": "FIN 4514",
           "title": "Portfolio Analysis and Management"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "17:30",
-          "end": "19:15",
-          "course": "MAC 2313",
-          "title": "Calculus with Analytic Geometry III"
         },
         {
           "days": [
@@ -11507,6 +11445,16 @@
         },
         {
           "days": [
+            "M",
+            "W"
+          ],
+          "start": "13:30",
+          "end": "15:00",
+          "course": "MUN 3343L",
+          "title": "Chamber Singers"
+        },
+        {
+          "days": [
             "F"
           ],
           "start": "13:30",
@@ -11651,299 +11599,6 @@
         }
       ]
     },
-    "PAC-M0261": {
-      "building": "PAC",
-      "room": "M0261",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W",
-            "F"
-          ],
-          "start": "10:30",
-          "end": "11:20",
-          "course": "MUH 3633",
-          "title": "Music in the United States"
-        },
-        {
-          "days": [
-            "W",
-            "F"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "TPP 2272C",
-          "title": "Applied Vocal Methods in Musical Theatre"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "MUT 6621",
-          "title": "Techniques and Concepts of Musical Analysis"
-        },
-        {
-          "days": [
-            "M",
-            "W",
-            "F"
-          ],
-          "start": "08:30",
-          "end": "09:20",
-          "course": "MUT 1122",
-          "title": "Music Theory and Musicianship II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "08:00",
-          "end": "08:50",
-          "course": "MUT 1122",
-          "title": "Music Theory and Musicianship II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "MUT 4571",
-          "title": "Analysis of Twentieth-Century Music"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 5453",
-          "title": "Clarinet V"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 6463",
-          "title": "Clarinet VI"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 1213",
-          "title": "Secondary Clarinet"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 1413",
-          "title": "Clarinet I"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 2423",
-          "title": "Clarinet II"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 3433",
-          "title": "Clarinet III"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 3433",
-          "title": "Clarinet III"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVW 4443",
-          "title": "Clarinet IV"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "14:00",
-          "end": "15:20",
-          "course": "THE 5485",
-          "title": "Dramaturgy"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "THE 3549",
-          "title": "Topics in Theatre Studies"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "14:00",
-          "end": "15:20",
-          "course": "THE 4481",
-          "title": "Dramaturgy"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MUC 2202C",
-          "title": "Applied Composition II"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MUC 3105C",
-          "title": "Composition III"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MUC 4106C",
-          "title": "Composition IV"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MUC 4106C",
-          "title": "Composition IV"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "MUS 5927",
-          "title": "Music Performance Workshop"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "MUS 4923",
-          "title": "Music Performance Workshop"
-        },
-        {
-          "days": [
-            "M",
-            "W",
-            "F"
-          ],
-          "start": "12:30",
-          "end": "13:20",
-          "course": "MVV 5651",
-          "title": "Voice Pedagogy"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVV 6452",
-          "title": "Voice VI"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVV 3431",
-          "title": "Voice III"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVV 3431",
-          "title": "Voice III"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVV 4441",
-          "title": "Voice IV"
-        },
-        {
-          "days": [
-            "M",
-            "W",
-            "F"
-          ],
-          "start": "12:30",
-          "end": "13:20",
-          "course": "MVV 4640",
-          "title": "Voice Pedagogy"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "11:30",
-          "end": "13:20",
-          "course": "TPA 2600C",
-          "title": "Stage Management: Introduction"
-        }
-      ]
-    },
     "PAC-M0114": {
       "building": "PAC",
       "room": "M0114",
@@ -11992,24 +11647,6 @@
           "end": "12:20",
           "course": "MVJ 1213",
           "title": "Jazz Guitar I"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVJ 1214",
-          "title": "Jazz Bass I"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
-          "course": "MVJ 2223",
-          "title": "Jazz Guitar II"
         },
         {
           "days": [
@@ -12878,13 +12515,12 @@
         },
         {
           "days": [
-            "M",
-            "W"
+            "T"
           ],
-          "start": "11:30",
-          "end": "12:45",
-          "course": "MGF 1131",
-          "title": "Mathematics in Context"
+          "start": "13:00",
+          "end": "14:40",
+          "course": "SPN 1121C",
+          "title": "Elementary Spanish Language and Civilization II"
         }
       ]
     },
@@ -13037,8 +12673,8 @@
         },
         {
           "days": [
-            "T",
-            "R"
+            "M",
+            "W"
           ],
           "start": "12:00",
           "end": "13:15",
@@ -13050,10 +12686,10 @@
             "T",
             "R"
           ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "CLP 4314",
-          "title": "Health Psychology"
+          "start": "12:00",
+          "end": "13:15",
+          "course": "HSC 4558",
+          "title": "Pathophysiology II"
         },
         {
           "days": [
@@ -13062,8 +12698,8 @@
           ],
           "start": "09:00",
           "end": "10:15",
-          "course": "MCB 5225",
-          "title": "Molecular Biology of Disease"
+          "course": "MCB 4224",
+          "title": "Molecular Biology of Diseases"
         },
         {
           "days": [
@@ -13165,15 +12801,6 @@
           "days": [
             "T"
           ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "ASH 4404",
-          "title": "Modern China"
-        },
-        {
-          "days": [
-            "T"
-          ],
           "start": "10:30",
           "end": "11:45",
           "course": "EMA 4013C",
@@ -13188,33 +12815,6 @@
           "end": "10:15",
           "course": "SPA 4478",
           "title": "Multicultural Aspects of Communication Disorders & Differences"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "14:50",
-          "course": "ENT 4183",
-          "title": "Technological Entrepreneurship"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "12:30",
-          "end": "13:20",
-          "course": "COP 3502C",
-          "title": "Computer Science I"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "14:30",
-          "end": "15:20",
-          "course": "COP 3502C",
-          "title": "Computer Science I"
         },
         {
           "days": [
@@ -13376,15 +12976,6 @@
           "end": "11:45",
           "course": "SPN 2201",
           "title": "Intermediate Spanish Language and Civilization II"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "EVR 3008",
-          "title": "Foundations of Environmental Studies"
         }
       ]
     },
@@ -13402,6 +12993,16 @@
           "end": "09:20",
           "course": "PHY 2020",
           "title": "Concepts of Physics"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "17:00",
+          "end": "19:50",
+          "course": "PHY 2048C",
+          "title": "General Physics Using Calculus I Studio"
         }
       ]
     },
@@ -13409,16 +13010,6 @@
       "building": "MSB",
       "room": "0260",
       "slots": [
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "09:30",
-          "end": "10:15",
-          "course": "PHY 2048",
-          "title": "General Physics Using Calculus I"
-        },
         {
           "days": [
             "M",
@@ -13518,10 +13109,19 @@
       "slots": [
         {
           "days": [
+            "T"
+          ],
+          "start": "09:30",
+          "end": "10:20",
+          "course": "PHY 2048",
+          "title": "General Physics Using Calculus I"
+        },
+        {
+          "days": [
             "R"
           ],
-          "start": "15:30",
-          "end": "16:20",
+          "start": "07:30",
+          "end": "08:20",
           "course": "PHY 2048",
           "title": "General Physics Using Calculus I"
         },
@@ -13565,6 +13165,15 @@
           "days": [
             "W"
           ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "PHY 2049",
+          "title": "General Physics Using Calculus II"
+        },
+        {
+          "days": [
+            "W"
+          ],
           "start": "12:30",
           "end": "13:20",
           "course": "PHY 2049",
@@ -13585,15 +13194,6 @@
           ],
           "start": "11:30",
           "end": "12:20",
-          "course": "PHY 2053",
-          "title": "College Physics I"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:30",
-          "end": "13:20",
           "course": "PHY 2053",
           "title": "College Physics I"
         },
@@ -13796,10 +13396,28 @@
         },
         {
           "days": [
+            "M"
+          ],
+          "start": "07:30",
+          "end": "09:20",
+          "course": "PHY 2048L",
+          "title": "General Physics Using Calculus I Laboratory"
+        },
+        {
+          "days": [
             "R"
           ],
           "start": "07:30",
           "end": "09:20",
+          "course": "PHY 2049L",
+          "title": "General Physics Using Calculus II Laboratory"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "15:30",
+          "end": "17:20",
           "course": "PHY 2049L",
           "title": "General Physics Using Calculus II Laboratory"
         },
@@ -13818,15 +13436,6 @@
           ],
           "start": "07:30",
           "end": "09:20",
-          "course": "PHY 2049L",
-          "title": "General Physics Using Calculus II Laboratory"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "11:30",
-          "end": "13:20",
           "course": "PHY 2049L",
           "title": "General Physics Using Calculus II Laboratory"
         },
@@ -13841,13 +13450,64 @@
         }
       ]
     },
+    "MSB-0339": {
+      "building": "MSB",
+      "room": "0339",
+      "slots": [
+        {
+          "days": [
+            "M"
+          ],
+          "start": "15:30",
+          "end": "17:20",
+          "course": "PHY 2048C",
+          "title": "Honors General Physics Using Calculus I"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "17:30",
+          "end": "19:20",
+          "course": "PHY 2048L",
+          "title": "General Physics Using Calculus I Laboratory"
+        }
+      ]
+    },
     "MSB-0337": {
       "building": "MSB",
       "room": "0337",
       "slots": [
         {
           "days": [
-            "M"
+            "T"
+          ],
+          "start": "07:30",
+          "end": "09:20",
+          "course": "PHY 2049L",
+          "title": "General Physics Using Calculus II Laboratory"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "17:30",
+          "end": "19:20",
+          "course": "PHY 2049L",
+          "title": "General Physics Using Calculus II Laboratory"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "07:30",
+          "end": "09:20",
+          "course": "PHY 2049L",
+          "title": "General Physics Using Calculus II Laboratory"
+        },
+        {
+          "days": [
+            "W"
           ],
           "start": "09:30",
           "end": "11:20",
@@ -13856,16 +13516,7 @@
         },
         {
           "days": [
-            "T"
-          ],
-          "start": "07:30",
-          "end": "09:20",
-          "course": "PHY 2049L",
-          "title": "General Physics Using Calculus II Laboratory"
-        },
-        {
-          "days": [
-            "T"
+            "W"
           ],
           "start": "17:30",
           "end": "19:20",
@@ -13896,15 +13547,6 @@
           ],
           "start": "07:30",
           "end": "09:20",
-          "course": "PHY 2049L",
-          "title": "General Physics Using Calculus II Laboratory"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "15:30",
-          "end": "17:20",
           "course": "PHY 2049L",
           "title": "General Physics Using Calculus II Laboratory"
         },
@@ -13972,15 +13614,6 @@
           "days": [
             "T"
           ],
-          "start": "13:30",
-          "end": "15:20",
-          "course": "PHY 2053L",
-          "title": "College Physics I Laboratory"
-        },
-        {
-          "days": [
-            "T"
-          ],
           "start": "17:30",
           "end": "19:20",
           "course": "PHY 2053L",
@@ -14008,17 +13641,17 @@
           "days": [
             "W"
           ],
-          "start": "17:30",
-          "end": "19:20",
+          "start": "13:30",
+          "end": "15:20",
           "course": "PHY 2053L",
           "title": "College Physics I Laboratory"
         },
         {
           "days": [
-            "R"
+            "W"
           ],
-          "start": "13:30",
-          "end": "15:20",
+          "start": "17:30",
+          "end": "19:20",
           "course": "PHY 2053L",
           "title": "College Physics I Laboratory"
         },
@@ -14066,16 +13699,7 @@
       "slots": [
         {
           "days": [
-            "M"
-          ],
-          "start": "15:30",
-          "end": "17:20",
-          "course": "PHY 2054L",
-          "title": "College Physics II Laboratory"
-        },
-        {
-          "days": [
-            "T"
+            "W"
           ],
           "start": "07:30",
           "end": "09:20",
@@ -14086,8 +13710,8 @@
           "days": [
             "W"
           ],
-          "start": "07:30",
-          "end": "09:20",
+          "start": "15:30",
+          "end": "17:20",
           "course": "PHY 2054L",
           "title": "College Physics II Laboratory"
         },
@@ -14097,15 +13721,6 @@
           ],
           "start": "17:30",
           "end": "19:20",
-          "course": "PHY 2054L",
-          "title": "College Physics II Laboratory"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "11:30",
-          "end": "13:20",
           "course": "PHY 2054L",
           "title": "College Physics II Laboratory"
         },
@@ -14156,6 +13771,69 @@
         }
       ]
     },
+    "NSC-O117": {
+      "building": "NSC",
+      "room": "O117",
+      "slots": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "15:00",
+          "end": "16:20",
+          "course": "PHY 3323",
+          "title": "Electricity and Magnetism I"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "SPC 4331",
+          "title": "Nonverbal Communication"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "SYP 3520",
+          "title": "Criminology"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "ACG 4401C",
+          "title": "Accounting Information Systems"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "PHH 3701",
+          "title": "Native American Philosophy"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "STA 6367",
+          "title": "Statistical Methodology for Data Science II"
+        }
+      ]
+    },
     "HS1-O107": {
       "building": "HS1",
       "room": "O107",
@@ -14185,10 +13863,10 @@
             "T",
             "R"
           ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "FIN 3414",
-          "title": "Intermediate Corporate Finance"
+          "start": "13:30",
+          "end": "14:45",
+          "course": "FIN 4424",
+          "title": "Advanced Topics in Financial Management"
         },
         {
           "days": [
@@ -14261,16 +13939,6 @@
         },
         {
           "days": [
-            "T",
-            "R"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "ENC 1102",
-          "title": "Composition II"
-        },
-        {
-          "days": [
             "M",
             "W"
           ],
@@ -14297,6 +13965,40 @@
           "end": "13:15",
           "course": "ENG 3836",
           "title": "Careers and Professional Practices in Writing and Rhetoric"
+        }
+      ]
+    },
+    "NSC-O115": {
+      "building": "NSC",
+      "room": "O115",
+      "slots": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:50",
+          "course": "PHY 4324",
+          "title": "Electricity and Magnetism II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "13:30",
+          "end": "16:20",
+          "course": "SPA 4476",
+          "title": "Speech Disorders Across the Lifespan"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "07:30",
+          "end": "09:15",
+          "course": "MAC 2311C",
+          "title": "Calculus with Analytic Geometry I"
         }
       ]
     },
@@ -14365,59 +14067,6 @@
           "end": "16:50",
           "course": "INR 7337",
           "title": "Issues in International Security"
-        }
-      ]
-    },
-    "NSC-O117": {
-      "building": "NSC",
-      "room": "O117",
-      "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "SPC 4331",
-          "title": "Nonverbal Communication"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "SYP 3520",
-          "title": "Criminology"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "ACG 4401C",
-          "title": "Accounting Information Systems"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "PHH 3701",
-          "title": "Native American Philosophy"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "18:00",
-          "end": "19:15",
-          "course": "STA 6367",
-          "title": "Statistical Methodology for Data Science II"
         }
       ]
     },
@@ -14497,13 +14146,12 @@
         },
         {
           "days": [
-            "T",
-            "R"
+            "W"
           ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ACG 3361",
-          "title": "Cost Accounting I"
+          "start": "12:00",
+          "end": "13:15",
+          "course": "ENC 1102",
+          "title": "Composition II"
         },
         {
           "days": [
@@ -14523,6 +14171,16 @@
           "end": "11:45",
           "course": "EEE 4463",
           "title": "MEMS Devices and Applications"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "EEE 4775",
+          "title": "Real-Time Systems"
         },
         {
           "days": [
@@ -14554,6 +14212,77 @@
         }
       ]
     },
+    "NSC-O110": {
+      "building": "NSC",
+      "room": "O110",
+      "slots": [
+        {
+          "days": [
+            "T"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "SYP 4550",
+          "title": "Drug Use in Society"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "COM 4563",
+          "title": "Principles of Social Innovation and Activism"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "SYG 2010",
+          "title": "Social Problems"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "MLS 4505",
+          "title": "Immunodiagnostics"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "12:00",
+          "end": "14:50",
+          "course": "CAP 5151",
+          "title": "Internet of Things Security and Privacy"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "CAP 6614",
+          "title": "Current Topics in Machine Learning"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "PUR 3204C",
+          "title": "Ad/PR Professional Foundations"
+        }
+      ]
+    },
     "DPAC-0279": {
       "building": "DPAC",
       "room": "0279",
@@ -14569,26 +14298,6 @@
         },
         {
           "days": [
-            "T",
-            "R"
-          ],
-          "start": "11:30",
-          "end": "12:45",
-          "course": "MAC 1114C",
-          "title": "College Trigonometry"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "14:30",
-          "end": "15:45",
-          "course": "MAC 1140C",
-          "title": "Pre-Calculus Algebra"
-        },
-        {
-          "days": [
             "T"
           ],
           "start": "18:00",
@@ -14598,10 +14307,218 @@
         }
       ]
     },
-    "PAC-T0110": {
+    "PAC-M0261": {
       "building": "PAC",
-      "room": "T0110",
+      "room": "M0261",
       "slots": [
+        {
+          "days": [
+            "W",
+            "F"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "TPP 2272C",
+          "title": "Applied Vocal Methods in Musical Theatre"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "MUT 6621",
+          "title": "Techniques and Concepts of Musical Analysis"
+        },
+        {
+          "days": [
+            "M",
+            "W",
+            "F"
+          ],
+          "start": "08:30",
+          "end": "09:20",
+          "course": "MUT 1122",
+          "title": "Music Theory and Musicianship II"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "08:00",
+          "end": "08:50",
+          "course": "MUT 1122",
+          "title": "Music Theory and Musicianship II"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "MUT 4571",
+          "title": "Analysis of Twentieth-Century Music"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 5453",
+          "title": "Clarinet V"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 6463",
+          "title": "Clarinet VI"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 1213",
+          "title": "Secondary Clarinet"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 1413",
+          "title": "Clarinet I"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 2423",
+          "title": "Clarinet II"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 3433",
+          "title": "Clarinet III"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 3433",
+          "title": "Clarinet III"
+        },
+        {
+          "days": [
+            "F"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVW 4443",
+          "title": "Clarinet IV"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "14:00",
+          "end": "15:20",
+          "course": "THE 5485",
+          "title": "Dramaturgy"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "THE 3549",
+          "title": "Topics in Theatre Studies"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "14:00",
+          "end": "15:20",
+          "course": "THE 4481",
+          "title": "Dramaturgy"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MUC 2202C",
+          "title": "Applied Composition II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MUC 3105C",
+          "title": "Composition III"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MUC 4106C",
+          "title": "Composition IV"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MUC 4106C",
+          "title": "Composition IV"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "MUS 5927",
+          "title": "Music Performance Workshop"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "MUS 4923",
+          "title": "Music Performance Workshop"
+        },
         {
           "days": [
             "M",
@@ -14610,9 +14527,62 @@
           ],
           "start": "12:30",
           "end": "13:20",
-          "course": "TPP 2110C",
-          "title": "Acting I - Freeing the Actor"
+          "course": "MVV 5651",
+          "title": "Voice Pedagogy"
         },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVV 6452",
+          "title": "Voice VI"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVV 3431",
+          "title": "Voice III"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVV 3431",
+          "title": "Voice III"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "11:30",
+          "end": "12:20",
+          "course": "MVV 4441",
+          "title": "Voice IV"
+        },
+        {
+          "days": [
+            "M",
+            "W",
+            "F"
+          ],
+          "start": "12:30",
+          "end": "13:20",
+          "course": "MVV 4640",
+          "title": "Voice Pedagogy"
+        }
+      ]
+    },
+    "PAC-T0110": {
+      "building": "PAC",
+      "room": "T0110",
+      "slots": [
         {
           "days": [
             "T",
@@ -15203,6 +15173,60 @@
           "days": [
             "W"
           ],
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 2071",
+          "title": "Principles of Managerial Accounting"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 2071",
+          "title": "Principles of Managerial Accounting"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 2071",
+          "title": "Principles of Managerial Accounting"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 2071",
+          "title": "Principles of Managerial Accounting"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 2071",
+          "title": "Principles of Managerial Accounting"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:20",
+          "course": "ACG 2071",
+          "title": "Principles of Managerial Accounting"
+        },
+        {
+          "days": [
+            "W"
+          ],
           "start": "13:30",
           "end": "14:50",
           "course": "ACG 2071",
@@ -15306,114 +15330,6 @@
           "end": "16:20",
           "course": "ACG 2071",
           "title": "Principles of Managerial Accounting"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:20",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:50",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:50",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:50",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:50",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:50",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:50",
-          "course": "ACG 3173",
-          "title": "Accounting for Decision-Makers"
         },
         {
           "days": [
@@ -15603,16 +15519,6 @@
         },
         {
           "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "FIN 3414",
-          "title": "Intermediate Corporate Finance"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
@@ -15685,6 +15591,69 @@
           "end": "17:45",
           "course": "CCE 4402",
           "title": "Construction Equipment and Productivity"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "HSC 2524",
+          "title": "Introduction to Human Disease"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "HSC 4501",
+          "title": "Epidemiology of Chronic Diseases"
         },
         {
           "days": [
@@ -15818,6 +15787,15 @@
           "end": "13:15",
           "course": "EEE 4309C",
           "title": "Electronics II"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "14:50",
+          "course": "MCB 4276",
+          "title": "Epidemiology of Infectious Diseases"
         }
       ]
     },
@@ -16152,6 +16130,25 @@
         },
         {
           "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "BOT 4223C",
+          "title": "Plant Anatomy"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:45",
+          "course": "BOT 4223C",
+          "title": "Plant Anatomy"
+        },
+        {
+          "days": [
             "F"
           ],
           "start": "10:00",
@@ -16215,15 +16212,6 @@
         },
         {
           "days": [
-            "T"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "PCB 6096",
-          "title": "Professional Development in Biology II"
-        },
-        {
-          "days": [
             "T",
             "R"
           ],
@@ -16257,6 +16245,16 @@
           "end": "10:15",
           "course": "CHM 4930",
           "title": "Chemistry Seminar"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "18:00",
+          "end": "19:15",
+          "course": "EGN 3420",
+          "title": "Engineering Analysis"
         },
         {
           "days": [
@@ -16318,16 +16316,6 @@
             "T",
             "R"
           ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "BSC 2010C",
-          "title": "Biology I"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
           "start": "16:30",
           "end": "17:45",
           "course": "COP 3330",
@@ -16351,16 +16339,6 @@
           "end": "13:15",
           "course": "MAC 1114C",
           "title": "College Trigonometry"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "MAC 2311C",
-          "title": "Calculus with Analytic Geometry I"
         },
         {
           "days": [
@@ -16470,41 +16448,17 @@
         }
       ]
     },
-    "CHEM-0108": {
-      "building": "CHEM",
-      "room": "0108",
-      "slots": [
-        {
-          "days": [
-            "F"
-          ],
-          "start": "13:30",
-          "end": "16:20",
-          "course": "CHM 2046L",
-          "title": "Chemistry Fundamentals Laboratory"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "16:30",
-          "end": "19:20",
-          "course": "CHM 2046L",
-          "title": "Chemistry Fundamentals Laboratory"
-        }
-      ]
-    },
     "NSC-O101": {
       "building": "NSC",
       "room": "O101",
       "slots": [
         {
           "days": [
-            "M",
-            "W"
+            "T",
+            "R"
           ],
-          "start": "12:00",
-          "end": "13:15",
+          "start": "09:00",
+          "end": "10:15",
           "course": "CHM 2211",
           "title": "Organic Chemistry II"
         },
@@ -16565,34 +16519,19 @@
           "days": [
             "R"
           ],
-          "start": "07:30",
-          "end": "10:20",
-          "course": "CHM 2211L",
-          "title": "Organic Laboratory Techniques I"
+          "start": "13:30",
+          "end": "19:20",
+          "course": "CHM 3215L",
+          "title": "Advanced Organic Laboratory Techniques"
         },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "13:20",
-          "course": "CHS 3511L",
-          "title": "Trace Evidence Lab"
-        }
-      ]
-    },
-    "CHEM-0202": {
-      "building": "CHEM",
-      "room": "0202",
-      "slots": [
         {
           "days": [
             "F"
           ],
           "start": "07:30",
-          "end": "10:20",
-          "course": "CHM 2211L",
-          "title": "Organic Laboratory Techniques I"
+          "end": "13:20",
+          "course": "CHM 3215L",
+          "title": "Advanced Organic Laboratory Techniques"
         },
         {
           "days": [
@@ -16628,6 +16567,16 @@
           "end": "16:15",
           "course": "CJE 4014",
           "title": "Police and Society"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HSC 4730",
+          "title": "Applied Health Research Methodology"
         },
         {
           "days": [
@@ -16847,60 +16796,6 @@
           "end": "20:50",
           "course": "THE 5910",
           "title": "Research Methods in Theatre"
-        }
-      ]
-    },
-    "TCH-0211": {
-      "building": "TCH",
-      "room": "0211",
-      "slots": [
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "CRW 4320",
-          "title": "Poetry Writing Workshop II"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "EUH 6939",
-          "title": "Seminar in European History"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "THE 4543H",
-          "title": "Honors Theatre for Social Change"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "HIS 5503",
-          "title": "History of Technology"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "SPW 4364",
-          "title": "Latin-American Narrative/Essay"
         }
       ]
     },
@@ -17230,10 +17125,28 @@
         },
         {
           "days": [
+            "T"
+          ],
+          "start": "10:30",
+          "end": "12:20",
+          "course": "DIG 3727C",
+          "title": "Game Level Design"
+        },
+        {
+          "days": [
             "R"
           ],
           "start": "08:30",
           "end": "10:20",
+          "course": "DIG 3727C",
+          "title": "Game Level Design"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "10:30",
+          "end": "12:20",
           "course": "DIG 3727C",
           "title": "Game Level Design"
         },
@@ -17335,21 +17248,6 @@
         }
       ]
     },
-    "OTC5-0102": {
-      "building": "OTC5",
-      "room": "0102",
-      "slots": [
-        {
-          "days": [
-            "W"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "DIG 6397C",
-          "title": "Animation and Visual Effects Production V"
-        }
-      ]
-    },
     "CMB-O305": {
       "building": "CMB",
       "room": "O305",
@@ -17362,6 +17260,24 @@
           "end": "20:50",
           "course": "DIG 6605",
           "title": "Physical Computing"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "10:30",
+          "end": "12:20",
+          "course": "DIG 4294C",
+          "title": "Post-Production Game FX"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "12:20",
+          "course": "DIG 4294C",
+          "title": "Post-Production Game FX"
         },
         {
           "days": [
@@ -17455,16 +17371,6 @@
           "end": "13:50",
           "course": "DIG 4325C",
           "title": "Look Modeling Workshop"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "14:00",
-          "end": "16:50",
-          "course": "DIG 4326C",
-          "title": "Geometrical Modeling Workshop"
         },
         {
           "days": [
@@ -17586,6 +17492,24 @@
           "end": "10:20",
           "course": "DIG 4324C",
           "title": "Modeling for Realtime Systems II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "15:30",
+          "end": "17:20",
+          "course": "DIG 4715C",
+          "title": "Game Production"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "15:30",
+          "end": "17:20",
+          "course": "DIG 4715C",
+          "title": "Game Production"
         },
         {
           "days": [
@@ -17849,6 +17773,16 @@
         },
         {
           "days": [
+            "T",
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "EGN 3331C",
+          "title": "Mechanics of Materials"
+        },
+        {
+          "days": [
             "M",
             "W"
           ],
@@ -17948,17 +17882,17 @@
           "days": [
             "M"
           ],
-          "start": "10:30",
-          "end": "13:20",
-          "course": "EEX 3450",
-          "title": "Young Children With Special Needs"
+          "start": "18:00",
+          "end": "20:50",
+          "course": "EDA 7426",
+          "title": "Doctoral Academic Research and Writing for Education"
         },
         {
           "days": [
-            "T"
+            "R"
           ],
-          "start": "09:00",
-          "end": "10:15",
+          "start": "13:30",
+          "end": "14:45",
           "course": "ENC 1102",
           "title": "Composition II"
         },
@@ -18016,6 +17950,16 @@
           "end": "14:45",
           "course": "THE 2000H",
           "title": "Honors Theatre Survey"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "COP 3502C",
+          "title": "Honors Computer Science I"
         }
       ]
     },
@@ -18025,7 +17969,7 @@
       "slots": [
         {
           "days": [
-            "W"
+            "T"
           ],
           "start": "17:00",
           "end": "19:50",
@@ -18034,7 +17978,7 @@
         },
         {
           "days": [
-            "T"
+            "M"
           ],
           "start": "17:00",
           "end": "19:50",
@@ -18089,6 +18033,15 @@
           "end": "14:45",
           "course": "EMA 4115",
           "title": "Transport Phenomena in Materials"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "13:30",
+          "end": "16:20",
+          "course": "SOW 3401",
+          "title": "Social Work Research"
         },
         {
           "days": [
@@ -18186,6 +18139,97 @@
         }
       ]
     },
+    "TCH-0101": {
+      "building": "TCH",
+      "room": "0101",
+      "slots": [
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "ENC 1102",
+          "title": "Composition II"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "15:00",
+          "end": "17:50",
+          "course": "MAN 4350",
+          "title": "Performance Management"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "RUS 2201",
+          "title": "Intermediate Russian Language and Civilization II"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "SPN 3300",
+          "title": "Advanced Spanish Grammar and Composition"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "SPN 4410",
+          "title": "Advanced Spanish Conversation"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "AML 3640",
+          "title": "Native American Literature"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "HIS 4150",
+          "title": "History and Historians"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "LIT 3932",
+          "title": "Topics in Popular Fiction"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "LIT 3933",
+          "title": "Literature and Law"
+        }
+      ]
+    },
     "CB1-O113": {
       "building": "CB1",
       "room": "O113",
@@ -18206,16 +18250,6 @@
           ],
           "start": "12:00",
           "end": "13:15",
-          "course": "ENC 1102",
-          "title": "Composition II"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "09:00",
-          "end": "10:15",
           "course": "ENC 1102",
           "title": "Composition II"
         },
@@ -18319,38 +18353,6 @@
           "end": "15:50",
           "course": "CAP 6938",
           "title": "Special Topics"
-        }
-      ]
-    },
-    "DPAC-0348": {
-      "building": "DPAC",
-      "room": "0348",
-      "slots": [
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "11:30",
-          "end": "12:45",
-          "course": "ENC 1102",
-          "title": "Composition II"
-        }
-      ]
-    },
-    "DPAC-0202": {
-      "building": "DPAC",
-      "room": "0202",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "13:00",
-          "end": "14:15",
-          "course": "ENC 1102",
-          "title": "Composition II"
         }
       ]
     },
@@ -18541,77 +18543,6 @@
         }
       ]
     },
-    "TCH-0107": {
-      "building": "TCH",
-      "room": "0107",
-      "slots": [
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "ENC 1102",
-          "title": "Composition II"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "ENC 3331",
-          "title": "Rhetoric and Civic Engagement"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "ANT 4165",
-          "title": "Archaeology of Pre-Columbian South America"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "BSC 5665",
-          "title": "Clinical Embryology and Congenital Malformations"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "19:50",
-          "course": "ENG 6810",
-          "title": "Theories of Texts and Technology"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "PCB 4805",
-          "title": "Endocrinology"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "ZOO 4605",
-          "title": "Human Clinical Embryology and Congenital Malformation"
-        }
-      ]
-    },
     "TCH-0102": {
       "building": "TCH",
       "room": "0102",
@@ -18646,16 +18577,6 @@
           "days": [
             "T",
             "R"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "ENC 3241",
-          "title": "Writing for the Technical Professional"
-        },
-        {
-          "days": [
-            "M",
-            "W"
           ],
           "start": "10:30",
           "end": "11:45",
@@ -18933,6 +18854,50 @@
         }
       ]
     },
+    "TCH-0211": {
+      "building": "TCH",
+      "room": "0211",
+      "slots": [
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "EUH 6939",
+          "title": "Seminar in European History"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "THE 4543H",
+          "title": "Honors Theatre for Social Change"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "HIS 5503",
+          "title": "History of Technology"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "SPW 4364",
+          "title": "Latin-American Narrative/Essay"
+        }
+      ]
+    },
     "BA2-0301": {
       "building": "BA2",
       "room": "0301",
@@ -19101,60 +19066,6 @@
           "days": [
             "R"
           ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ECO 2023",
-          "title": "Principles of Microeconomics"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ECO 2023",
-          "title": "Principles of Microeconomics"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ECO 2023",
-          "title": "Principles of Microeconomics"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ECO 2023",
-          "title": "Principles of Microeconomics"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ECO 2023",
-          "title": "Principles of Microeconomics"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "16:30",
-          "end": "17:50",
-          "course": "ECO 2023",
-          "title": "Principles of Microeconomics"
-        },
-        {
-          "days": [
-            "R"
-          ],
           "start": "18:00",
           "end": "19:20",
           "course": "ECO 2023",
@@ -19267,15 +19178,6 @@
       "slots": [
         {
           "days": [
-            "M"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "GEB 4451",
-          "title": "Business Climate Analysis"
-        },
-        {
-          "days": [
             "W"
           ],
           "start": "12:00",
@@ -19291,66 +19193,6 @@
           "end": "14:50",
           "course": "GEB 4451",
           "title": "Business Climate Analysis"
-        }
-      ]
-    },
-    "BA2-0201": {
-      "building": "BA2",
-      "room": "0201",
-      "slots": [
-        {
-          "days": [
-            "F"
-          ],
-          "start": "09:00",
-          "end": "11:50",
-          "course": "GEB 4451",
-          "title": "Business Climate Analysis"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "09:00",
-          "end": "11:50",
-          "course": "MAN 3302",
-          "title": "Talent Management"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "15:00",
-          "end": "17:50",
-          "course": "MAN 3302",
-          "title": "Talent Management"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "09:00",
-          "end": "11:50",
-          "course": "MAN 3302",
-          "title": "Talent Management"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "12:00",
-          "end": "14:50",
-          "course": "MAN 4583",
-          "title": "Project Management"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "09:00",
-          "end": "11:50",
-          "course": "MAN 4737",
-          "title": "Integrated Management"
         }
       ]
     },
@@ -19513,15 +19355,6 @@
         },
         {
           "days": [
-            "M"
-          ],
-          "start": "08:30",
-          "end": "10:20",
-          "course": "CGN 3700C",
-          "title": "Civil Engineering Measurements"
-        },
-        {
-          "days": [
             "M",
             "W"
           ],
@@ -19557,78 +19390,6 @@
         }
       ]
     },
-    "TCH-0101": {
-      "building": "TCH",
-      "room": "0101",
-      "slots": [
-        {
-          "days": [
-            "T"
-          ],
-          "start": "15:00",
-          "end": "17:50",
-          "course": "MAN 4350",
-          "title": "Performance Management"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "RUS 2201",
-          "title": "Intermediate Russian Language and Civilization II"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "SPN 3300",
-          "title": "Advanced Spanish Grammar and Composition"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "SPN 4410",
-          "title": "Advanced Spanish Conversation"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "AML 3640",
-          "title": "Native American Literature"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "HIS 4150",
-          "title": "History and Historians"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "LIT 3933",
-          "title": "Literature and Law"
-        }
-      ]
-    },
     "BA1-O220": {
       "building": "BA1",
       "room": "O220",
@@ -19639,15 +19400,6 @@
           ],
           "start": "12:00",
           "end": "14:50",
-          "course": "MAN 4737",
-          "title": "Integrated Management"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "18:00",
-          "end": "20:50",
           "course": "MAN 4737",
           "title": "Integrated Management"
         }
@@ -19665,24 +19417,6 @@
           "end": "20:50",
           "course": "MMC 4411",
           "title": "Ad-PR Campaigns"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "09:00",
-          "end": "11:45",
-          "course": "FIL 2552C",
-          "title": "Editing I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "FIL 2552C",
-          "title": "Editing I"
         },
         {
           "days": [
@@ -19932,15 +19666,6 @@
           ],
           "start": "11:30",
           "end": "12:20",
-          "course": "MVV 2421",
-          "title": "Voice II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
           "course": "MVV 3431",
           "title": "Voice III"
         },
@@ -19970,132 +19695,6 @@
       "slots": [
         {
           "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:45",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "18:45",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "17:30",
-          "end": "20:20",
-          "course": "PEM 2121C",
-          "title": "Yoga"
-        },
-        {
-          "days": [
             "W"
           ],
           "start": "15:30",
@@ -20111,24 +19710,6 @@
           "end": "17:20",
           "course": "PEM 2405",
           "title": "Self Defense"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "19:00",
-          "end": "20:50",
-          "course": "PEM 2431",
-          "title": "Beginning Judo"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "12:20",
-          "course": "PEM 2431",
-          "title": "Beginning Judo"
         },
         {
           "days": [
@@ -20171,40 +19752,6 @@
           "end": "16:20",
           "course": "SPA 6559",
           "title": "Augmentative and Alternative Communication"
-        }
-      ]
-    },
-    "NSC-O115": {
-      "building": "NSC",
-      "room": "O115",
-      "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "16:20",
-          "course": "SPA 4476",
-          "title": "Speech Disorders Across the Lifespan"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "07:30",
-          "end": "09:15",
-          "course": "MAC 2311C",
-          "title": "Calculus with Analytic Geometry I"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "12:00",
-          "end": "13:15",
-          "course": "ZOO 3744H",
-          "title": "Honors Neurobiology"
         }
       ]
     },
@@ -20294,16 +19841,6 @@
           "end": "13:50",
           "course": "ART 3785C",
           "title": "Intermediate Ceramics: Wheel-throwing"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "14:00",
-          "end": "16:50",
-          "course": "ART 4780C",
-          "title": "Kiln Design and Building"
         }
       ]
     },
@@ -20318,6 +19855,16 @@
           ],
           "start": "08:00",
           "end": "10:50",
+          "course": "ART 2203C",
+          "title": "Design Fundamentals-Three Dimensional"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "11:00",
+          "end": "13:50",
           "course": "ART 2203C",
           "title": "Design Fundamentals-Three Dimensional"
         },
@@ -20364,6 +19911,15 @@
           "end": "11:15",
           "course": "ART 2203C",
           "title": "Design Fundamentals-Three Dimensional"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "14:30",
+          "end": "17:15",
+          "course": "ART 2300C",
+          "title": "Drawing Fundamentals I"
         }
       ]
     },
@@ -20386,8 +19942,8 @@
             "M",
             "W"
           ],
-          "start": "14:00",
-          "end": "16:50",
+          "start": "11:00",
+          "end": "13:50",
           "course": "ART 2300C",
           "title": "Drawing Fundamentals I"
         }
@@ -20397,6 +19953,26 @@
       "building": "VAB",
       "room": "0212",
       "slots": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "11:00",
+          "end": "13:50",
+          "course": "ART 2301C",
+          "title": "Drawing Fundamentals II"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "14:00",
+          "end": "16:50",
+          "course": "ART 2301C",
+          "title": "Drawing Fundamentals II"
+        },
         {
           "days": [
             "T",
@@ -20434,36 +20010,19 @@
         }
       ]
     },
-    "VAB-0112": {
-      "building": "VAB",
-      "room": "0112",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "17:00",
-          "end": "19:50",
-          "course": "ART 3433C",
-          "title": "Screen Printing"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "14:00",
-          "end": "16:50",
-          "course": "ART 4402C",
-          "title": "Advanced Printmaking"
-        }
-      ]
-    },
     "VAB-0165B": {
       "building": "VAB",
       "room": "0165B",
       "slots": [
+        {
+          "days": [
+            "F"
+          ],
+          "start": "10:00",
+          "end": "15:50",
+          "course": "ART 3709C",
+          "title": "Intermediate Sculpture"
+        },
         {
           "days": [
             "T",
@@ -20479,16 +20038,6 @@
             "M",
             "W"
           ],
-          "start": "11:00",
-          "end": "13:50",
-          "course": "ART 4945C",
-          "title": "Advanced Design Lab"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
           "start": "14:00",
           "end": "16:50",
           "course": "ART 4945C",
@@ -20496,19 +20045,19 @@
         }
       ]
     },
-    "VAB-0220": {
+    "VAB-0112": {
       "building": "VAB",
-      "room": "0220",
+      "room": "0112",
       "slots": [
         {
           "days": [
             "M",
             "W"
           ],
-          "start": "17:00",
-          "end": "19:50",
-          "course": "ART 4505C",
-          "title": "Advanced Painting"
+          "start": "14:00",
+          "end": "16:50",
+          "course": "ART 4402C",
+          "title": "Advanced Printmaking"
         }
       ]
     },
@@ -20587,6 +20136,15 @@
       "building": "HEC",
       "room": "0322",
       "slots": [
+        {
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:50",
+          "course": "CNT 4703C",
+          "title": "Design and Implementation of Computer Communication Networks"
+        },
         {
           "days": [
             "M"
@@ -20816,24 +20374,6 @@
         },
         {
           "days": [
-            "R"
-          ],
-          "start": "15:00",
-          "end": "17:45",
-          "course": "FIL 2534C",
-          "title": "Sound Design for Film I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "15:00",
-          "end": "17:45",
-          "course": "FIL 2534C",
-          "title": "Sound Design for Film I"
-        },
-        {
-          "days": [
             "T"
           ],
           "start": "09:00",
@@ -20897,79 +20437,10 @@
         }
       ]
     },
-    "NSC-O181A": {
-      "building": "NSC",
-      "room": "O181A",
-      "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "16:15",
-          "course": "FIL 2461C",
-          "title": "Cinematography I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "13:30",
-          "end": "16:15",
-          "course": "FIL 2461C",
-          "title": "Cinematography I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "09:00",
-          "end": "11:45",
-          "course": "FIL 2461C",
-          "title": "Cinematography I"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "09:00",
-          "end": "11:45",
-          "course": "FIL 4472C",
-          "title": "Cinematography II"
-        }
-      ]
-    },
     "NSC-O211B": {
       "building": "NSC",
       "room": "O211B",
       "slots": [
-        {
-          "days": [
-            "R"
-          ],
-          "start": "15:00",
-          "end": "17:45",
-          "course": "FIL 2534C",
-          "title": "Sound Design for Film I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "15:00",
-          "end": "17:45",
-          "course": "FIL 2534C",
-          "title": "Sound Design for Film I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "09:00",
-          "end": "11:45",
-          "course": "FIL 2552C",
-          "title": "Editing I"
-        },
         {
           "days": [
             "R"
@@ -20999,45 +20470,18 @@
         }
       ]
     },
-    "NSC-O211A": {
+    "NSC-O181A": {
       "building": "NSC",
-      "room": "O211A",
+      "room": "O181A",
       "slots": [
         {
           "days": [
-            "M"
+            "W"
           ],
-          "start": "15:00",
-          "end": "17:50",
-          "course": "FIL 2552C",
-          "title": "Editing I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "FIL 2552C",
-          "title": "Editing I"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "20:50",
-          "course": "RTV 3301",
-          "title": "Electronic Journalism I"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "13:30",
-          "end": "16:15",
-          "course": "RTV 3553",
-          "title": "Audio Reporting & Podcasting"
+          "start": "09:00",
+          "end": "11:45",
+          "course": "FIL 4472C",
+          "title": "Cinematography II"
         }
       ]
     },
@@ -21132,41 +20576,6 @@
           "end": "17:45",
           "course": "STA 6346",
           "title": "Advanced Statistical Inference I"
-        }
-      ]
-    },
-    "HEC-0110": {
-      "building": "HEC",
-      "room": "0110",
-      "slots": [
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "18:30",
-          "end": "20:15",
-          "course": "MAS 3105H",
-          "title": "Honors Matrix and Linear Algebra"
-        },
-        {
-          "days": [
-            "F"
-          ],
-          "start": "13:30",
-          "end": "15:15",
-          "course": "MAC 2311C",
-          "title": "Calculus with Analytic Geometry I"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "08:30",
-          "end": "10:15",
-          "course": "MAC 2312H",
-          "title": "Honors Calculus with Analytic Geometry II"
         }
       ]
     },
@@ -21416,6 +20825,16 @@
         },
         {
           "days": [
+            "T",
+            "R"
+          ],
+          "start": "17:00",
+          "end": "18:15",
+          "course": "MUN 3483",
+          "title": "String Ensemble"
+        },
+        {
+          "days": [
             "F"
           ],
           "start": "12:30",
@@ -21527,15 +20946,6 @@
           ],
           "start": "11:30",
           "end": "12:20",
-          "course": "MVV 2421",
-          "title": "Voice II"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "11:30",
-          "end": "12:20",
           "course": "MVV 3431",
           "title": "Voice III"
         },
@@ -21550,19 +20960,34 @@
         }
       ]
     },
+    "CON-0312M": {
+      "building": "CON",
+      "room": "0312M",
+      "slots": [
+        {
+          "days": [
+            "M"
+          ],
+          "start": "08:00",
+          "end": "09:50",
+          "course": "NUR 3065L",
+          "title": "Health Assessment Lab"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "course": "NUR 3065L",
+          "title": "Health Assessment Lab"
+        }
+      ]
+    },
     "CON-0106C": {
       "building": "CON",
       "room": "0106C",
       "slots": [
-        {
-          "days": [
-            "F"
-          ],
-          "start": "12:00",
-          "end": "13:50",
-          "course": "NUR 3065",
-          "title": "Health Assessment"
-        },
         {
           "days": [
             "R",
@@ -21622,64 +21047,6 @@
         }
       ]
     },
-    "CON-0312M": {
-      "building": "CON",
-      "room": "0312M",
-      "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "08:00",
-          "end": "09:50",
-          "course": "NUR 3065L",
-          "title": "Health Assessment Lab"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "14:00",
-          "end": "15:50",
-          "course": "NUR 3065L",
-          "title": "Health Assessment Lab"
-        }
-      ]
-    },
-    "CON-0106B": {
-      "building": "CON",
-      "room": "0106B",
-      "slots": [
-        {
-          "days": [
-            "R",
-            "F"
-          ],
-          "start": "10:00",
-          "end": "11:20",
-          "course": "NUR 3125",
-          "title": "Pathophysiology for Nursing Practice"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "14:30",
-          "end": "16:20",
-          "course": "NUR 3816",
-          "title": "Professional Nurse Seminar"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "12:00",
-          "end": "14:50",
-          "course": "NUR 4847",
-          "title": "Clinical Reasoning, Judgment, and Preparation for Nursing Practice"
-        }
-      ]
-    },
     "CON-0106A": {
       "building": "CON",
       "room": "0106A",
@@ -21719,29 +21086,10 @@
             "R",
             "F"
           ],
-          "start": "10:00",
-          "end": "11:50",
-          "course": "NUR 4227",
-          "title": "Nursing Care of the Adult II"
-        },
-        {
-          "days": [
-            "R",
-            "F"
-          ],
           "start": "08:00",
           "end": "09:20",
           "course": "NUR 4535",
           "title": "Psychiatric Mental Health Nursing"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "13:00",
-          "end": "15:50",
-          "course": "NUR 4829",
-          "title": "Accelerated Transitioning into Professional Practice as a Leader"
         },
         {
           "days": [
@@ -21789,6 +21137,15 @@
         },
         {
           "days": [
+            "W"
+          ],
+          "start": "14:30",
+          "end": "16:20",
+          "course": "NUR 3816",
+          "title": "Professional Nurse Seminar"
+        },
+        {
+          "days": [
             "M",
             "W"
           ],
@@ -21812,6 +21169,30 @@
           ],
           "start": "09:00",
           "end": "11:50",
+          "course": "NUR 4847",
+          "title": "Clinical Reasoning, Judgment, and Preparation for Nursing Practice"
+        }
+      ]
+    },
+    "CON-0106B": {
+      "building": "CON",
+      "room": "0106B",
+      "slots": [
+        {
+          "days": [
+            "W"
+          ],
+          "start": "14:30",
+          "end": "16:20",
+          "course": "NUR 3816",
+          "title": "Professional Nurse Seminar"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "14:50",
           "course": "NUR 4847",
           "title": "Clinical Reasoning, Judgment, and Preparation for Nursing Practice"
         }
@@ -22008,15 +21389,6 @@
         },
         {
           "days": [
-            "M"
-          ],
-          "start": "09:00",
-          "end": "09:50",
-          "course": "PSY 3204C",
-          "title": "Statistical Methods in Psychology"
-        },
-        {
-          "days": [
             "T"
           ],
           "start": "10:00",
@@ -22059,6 +21431,30 @@
         }
       ]
     },
+    "NSC-O211A": {
+      "building": "NSC",
+      "room": "O211A",
+      "slots": [
+        {
+          "days": [
+            "T"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "RTV 3301",
+          "title": "Electronic Journalism I"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "13:30",
+          "end": "16:15",
+          "course": "RTV 3553",
+          "title": "Audio Reporting & Podcasting"
+        }
+      ]
+    },
     "NSC-O161": {
       "building": "NSC",
       "room": "O161",
@@ -22089,21 +21485,12 @@
       "slots": [
         {
           "days": [
-            "M"
+            "W"
           ],
-          "start": "13:30",
-          "end": "17:45",
-          "course": "RTV 3942L",
-          "title": "Practicum"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "09:00",
-          "end": "12:50",
-          "course": "RTV 3942L",
-          "title": "Practicum"
+          "start": "10:30",
+          "end": "14:45",
+          "course": "RTV 3543C",
+          "title": "Principles of Studio Production"
         },
         {
           "days": [
@@ -22255,58 +21642,10 @@
         }
       ]
     },
-    "DPAC-0357": {
-      "building": "DPAC",
-      "room": "0357",
-      "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:00",
-          "end": "15:45",
-          "course": "BSC 2010C",
-          "title": "Biology I"
-        }
-      ]
-    },
-    "DPAC-0367": {
-      "building": "DPAC",
-      "room": "0367",
-      "slots": [
-        {
-          "days": [
-            "W"
-          ],
-          "start": "13:00",
-          "end": "15:45",
-          "course": "BSC 2010C",
-          "title": "Biology I"
-        }
-      ]
-    },
     "HS2-0202": {
       "building": "HS2",
       "room": "0202",
       "slots": [
-        {
-          "days": [
-            "W"
-          ],
-          "start": "10:30",
-          "end": "14:20",
-          "course": "BSC 3403C",
-          "title": "Quantitative Biological Methods"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "14:30",
-          "end": "18:20",
-          "course": "BSC 3403C",
-          "title": "Quantitative Biological Methods"
-        },
         {
           "days": [
             "R"
@@ -22331,15 +21670,6 @@
       "building": "HS2",
       "room": "0231",
       "slots": [
-        {
-          "days": [
-            "R"
-          ],
-          "start": "09:30",
-          "end": "13:20",
-          "course": "BSC 3403C",
-          "title": "Quantitative Biological Methods"
-        },
         {
           "days": [
             "R"
@@ -22411,8 +21741,8 @@
           "days": [
             "T"
           ],
-          "start": "13:30",
-          "end": "16:20",
+          "start": "08:30",
+          "end": "11:20",
           "course": "CGN 3501C",
           "title": "Civil Engineering Materials"
         },
@@ -22451,6 +21781,75 @@
           "end": "19:20",
           "course": "CGN 3501C",
           "title": "Civil Engineering Materials"
+        }
+      ]
+    },
+    "ENG2-0203": {
+      "building": "ENG2",
+      "room": "0203",
+      "slots": [
+        {
+          "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "CHS 6613",
+          "title": "Current Topics in Environmental Chemistry"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "18:00",
+          "end": "20:50",
+          "course": "CHS 4615",
+          "title": "Environmental Chemistry"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "16:30",
+          "end": "17:50",
+          "course": "MCB 3203",
+          "title": "Pathogenic Microbiology"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "STA 4321",
+          "title": "Statistical Theory I"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "STA 4724",
+          "title": "Big Data Analytics Methods"
+        }
+      ]
+    },
+    "CHEM-0202": {
+      "building": "CHEM",
+      "room": "0202",
+      "slots": [
+        {
+          "days": [
+            "W"
+          ],
+          "start": "10:30",
+          "end": "13:20",
+          "course": "CHS 3511L",
+          "title": "Trace Evidence Lab"
         }
       ]
     },
@@ -22534,15 +21933,6 @@
           "days": [
             "W"
           ],
-          "start": "13:30",
-          "end": "14:20",
-          "course": "COP 3223C",
-          "title": "Introduction to Programming with C"
-        },
-        {
-          "days": [
-            "W"
-          ],
           "start": "10:30",
           "end": "11:20",
           "course": "COP 3223C",
@@ -22592,24 +21982,6 @@
           "end": "16:20",
           "course": "COP 3223C",
           "title": "Introduction to Programming with C"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "18:30",
-          "end": "19:20",
-          "course": "COP 3223C",
-          "title": "Introduction to Programming with C"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "08:30",
-          "end": "09:20",
-          "course": "COP 3223C",
-          "title": "Introduction to Programming with C"
         }
       ]
     },
@@ -22655,36 +22027,36 @@
         }
       ]
     },
-    "RSH-0110": {
-      "building": "RSH",
-      "room": "0110",
+    "ENG1-O274": {
+      "building": "ENG1",
+      "room": "O274",
       "slots": [
         {
           "days": [
             "T"
           ],
+          "start": "15:00",
+          "end": "17:50",
+          "course": "EEE 4309C",
+          "title": "Electronics II"
+        },
+        {
+          "days": [
+            "M"
+          ],
           "start": "12:00",
-          "end": "13:15",
-          "course": "HFT 2071",
-          "title": "Introduction to the Entertainment Industry"
+          "end": "14:50",
+          "course": "EEE 4309C",
+          "title": "Electronics II"
         },
         {
           "days": [
-            "T"
+            "M"
           ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "HFT 2563",
-          "title": "Digital Marketing in Entertainment"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "HFT 3395",
-          "title": "Entertainment Technology and Innovation"
+          "start": "15:00",
+          "end": "17:50",
+          "course": "EEE 4309C",
+          "title": "Electronics II"
         }
       ]
     },
@@ -22719,15 +22091,6 @@
           "end": "16:15",
           "course": "HFT 3466",
           "title": "Merchandise Management in Theme Parks and Attractions"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "18:00",
-          "end": "19:15",
-          "course": "HFT 3603",
-          "title": "Legal Environment in the Hospitality and Tourism Industry"
         },
         {
           "days": [
@@ -22921,61 +22284,19 @@
         }
       ]
     },
-    "RSH-0108": {
-      "building": "RSH",
-      "room": "0108",
-      "slots": [
-        {
-          "days": [
-            "T"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "HFT 2750",
-          "title": "The Event Industry"
-        },
-        {
-          "days": [
-            "W"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "HFT 3593",
-          "title": "Consumer Behavior in Entertainment"
-        },
-        {
-          "days": [
-            "T"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "HFT 3813",
-          "title": "Marketing Analysis in the Food Industry"
-        },
-        {
-          "days": [
-            "R"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "HFT 4378",
-          "title": "Entertainment Portfolio Management"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "HFT 4614",
-          "title": "Risk Management in Theme Parks and Attractions"
-        }
-      ]
-    },
     "RSH-0205": {
       "building": "RSH",
       "room": "0205",
       "slots": [
+        {
+          "days": [
+            "W"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "HFT 2500",
+          "title": "Hospitality and Tourism Marketing"
+        },
         {
           "days": [
             "M"
@@ -23023,6 +22344,30 @@
         }
       ]
     },
+    "RSH-0110": {
+      "building": "RSH",
+      "room": "0110",
+      "slots": [
+        {
+          "days": [
+            "T"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "HFT 2563",
+          "title": "Digital Marketing in Entertainment"
+        },
+        {
+          "days": [
+            "W"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "HFT 3395",
+          "title": "Entertainment Technology and Innovation"
+        }
+      ]
+    },
     "RSH-0207": {
       "building": "RSH",
       "room": "0207",
@@ -23035,15 +22380,6 @@
           "end": "17:45",
           "course": "HFT 3273",
           "title": "Management of Modern Lodging Enterprises"
-        },
-        {
-          "days": [
-            "M"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "HFT 3670",
-          "title": "Hospitality and Event Risk Management"
         },
         {
           "days": [
@@ -23167,6 +22503,48 @@
         }
       ]
     },
+    "RSH-0108": {
+      "building": "RSH",
+      "room": "0108",
+      "slots": [
+        {
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "HFT 3593",
+          "title": "Consumer Behavior in Entertainment"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "HFT 3813",
+          "title": "Marketing Analysis in the Food Industry"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "HFT 4378",
+          "title": "Entertainment Portfolio Management"
+        },
+        {
+          "days": [
+            "M"
+          ],
+          "start": "16:30",
+          "end": "17:45",
+          "course": "HFT 4614",
+          "title": "Risk Management in Theme Parks and Attractions"
+        }
+      ]
+    },
     "RSH-0212": {
       "building": "RSH",
       "room": "0212",
@@ -23259,15 +22637,6 @@
         },
         {
           "days": [
-            "W"
-          ],
-          "start": "16:30",
-          "end": "17:45",
-          "course": "HMG 6347",
-          "title": "Contemporary Issues in the Resort Industry"
-        },
-        {
-          "days": [
             "R"
           ],
           "start": "16:30",
@@ -23301,7 +22670,7 @@
             "T"
           ],
           "start": "10:30",
-          "end": "12:50",
+          "end": "13:20",
           "course": "HMG 7584",
           "title": "Statistical Foundations in Hospitality & Tourism"
         }
@@ -23311,15 +22680,6 @@
       "building": "RSH",
       "room": "0221",
       "slots": [
-        {
-          "days": [
-            "T"
-          ],
-          "start": "13:30",
-          "end": "16:15",
-          "course": "HMG 7589",
-          "title": "Advanced Research Methods in Hospitality and Tourism"
-        },
         {
           "days": [
             "R"
@@ -23370,22 +22730,6 @@
           "end": "13:15",
           "course": "MAC 1140C",
           "title": "Pre-Calculus Algebra"
-        }
-      ]
-    },
-    "DPAC-0218": {
-      "building": "DPAC",
-      "room": "0218",
-      "slots": [
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "10:00",
-          "end": "11:40",
-          "course": "MAC 2233",
-          "title": "Concepts of Calculus"
         }
       ]
     },
@@ -23470,9 +22814,9 @@
         }
       ]
     },
-    "CROL-0102": {
+    "CROL-A214": {
       "building": "CROL",
-      "room": "0102",
+      "room": "A214",
       "slots": [
         {
           "days": [
@@ -23484,72 +22828,6 @@
           "course": "OSE 5203",
           "title": "Geometrical Optics"
         },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "OSE 5312",
-          "title": "Light Matter Interaction"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "OSE 6211",
-          "title": "Imaging and Optical Systems"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "13:30",
-          "end": "14:45",
-          "course": "OSE 6242",
-          "title": "Infrared Systems"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "09:00",
-          "end": "10:15",
-          "course": "OSE 6347",
-          "title": "Quantum Optics"
-        },
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "start": "15:00",
-          "end": "16:15",
-          "course": "OSE 6474",
-          "title": "Fundamentals of Optical Fiber Communications"
-        },
-        {
-          "days": [
-            "M",
-            "W"
-          ],
-          "start": "10:30",
-          "end": "11:45",
-          "course": "OSE 4520",
-          "title": "Laser Engineering"
-        }
-      ]
-    },
-    "CROL-A214": {
-      "building": "CROL",
-      "room": "A214",
-      "slots": [
         {
           "days": [
             "M",
@@ -23629,6 +22907,111 @@
           "end": "11:45",
           "course": "OSE 4830",
           "title": "Imaging and Display"
+        }
+      ]
+    },
+    "CROL-0102": {
+      "building": "CROL",
+      "room": "0102",
+      "slots": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "OSE 5312",
+          "title": "Light Matter Interaction"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "OSE 6211",
+          "title": "Imaging and Optical Systems"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "13:30",
+          "end": "14:45",
+          "course": "OSE 6242",
+          "title": "Infrared Systems"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "OSE 6347",
+          "title": "Quantum Optics"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "15:00",
+          "end": "16:15",
+          "course": "OSE 6474",
+          "title": "Fundamentals of Optical Fiber Communications"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "12:00",
+          "end": "13:15",
+          "course": "OSE 3200",
+          "title": "Geometric Optics"
+        },
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "OSE 4052",
+          "title": "Foundations of Photonics"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "course": "OSE 4052",
+          "title": "Foundations of Photonics"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "07:30",
+          "end": "08:45",
+          "course": "OSE 4240",
+          "title": "Introduction to Optical Design"
+        },
+        {
+          "days": [
+            "M",
+            "W"
+          ],
+          "start": "10:30",
+          "end": "11:45",
+          "course": "OSE 4520",
+          "title": "Laser Engineering"
         },
         {
           "days": [
@@ -23733,6 +23116,15 @@
       "slots": [
         {
           "days": [
+            "T"
+          ],
+          "start": "12:00",
+          "end": "14:50",
+          "course": "OSE 3200L",
+          "title": "Geometric Optics Lab"
+        },
+        {
+          "days": [
             "W"
           ],
           "start": "09:00",
@@ -23787,6 +23179,31 @@
         }
       ]
     },
+    "CROL-0103": {
+      "building": "CROL",
+      "room": "0103",
+      "slots": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "start": "09:00",
+          "end": "10:15",
+          "course": "OSE 4052",
+          "title": "Foundations of Photonics"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "course": "OSE 4052",
+          "title": "Foundations of Photonics"
+        }
+      ]
+    },
     "BIO-O305": {
       "building": "BIO",
       "room": "O305",
@@ -23800,6 +23217,15 @@
           "end": "16:15",
           "course": "PCB 6466",
           "title": "Methods in Experimental Ecology"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "11:00",
+          "end": "13:50",
+          "course": "PCB 3044L",
+          "title": "Principles of Ecology Laboratory"
         }
       ]
     },
@@ -23807,15 +23233,6 @@
       "building": "HS1",
       "room": "O250",
       "slots": [
-        {
-          "days": [
-            "M"
-          ],
-          "start": "09:00",
-          "end": "10:50",
-          "course": "PHT 5241",
-          "title": "Therapeutic Exercises I"
-        },
         {
           "days": [
             "M"
@@ -24113,6 +23530,33 @@
       "building": "CB1",
       "room": "O313",
       "slots": [
+        {
+          "days": [
+            "M"
+          ],
+          "start": "17:30",
+          "end": "20:20",
+          "course": "ZOO 3733C",
+          "title": "Human Anatomy"
+        },
+        {
+          "days": [
+            "T"
+          ],
+          "start": "13:30",
+          "end": "16:20",
+          "course": "ZOO 3733C",
+          "title": "Human Anatomy"
+        },
+        {
+          "days": [
+            "R"
+          ],
+          "start": "07:30",
+          "end": "10:20",
+          "course": "ZOO 3733C",
+          "title": "Human Anatomy"
+        },
         {
           "days": [
             "W"
